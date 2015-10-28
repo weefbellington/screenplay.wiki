@@ -1,3 +1,5 @@
+**Next:** [The Stage class](The-Stage-class)
+
 Screenplay is driven by a two primary architectural goals:
 
 1. **Reduce complexity**: monolithic UI components with [complex lifecycles](https://github.com/xxv/android-lifecycle) are bad and should be avoided. Applications should be built out of small, reusable parts
