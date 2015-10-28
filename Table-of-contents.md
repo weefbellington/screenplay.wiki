@@ -1,6 +1,6 @@
-For information about versioning/dependencies, please see [the README](https://github.com/weefbellington/screenplay).
+*For information about versioning/dependencies, please see [the README](https://github.com/weefbellington/screenplay).*
 
-For information about changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/CHANGELOG.md).
+*For information about changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/CHANGELOG.md).*
 
 #### Pages in this wiki
 
