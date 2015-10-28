@@ -2,7 +2,7 @@
 
 *For information about changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/screenplay/CHANGELOG.md).*
 
-#### Pages in this wiki
+#### Table of Contents
 
 #####1. [Core Features](Core-features)
 #####2. [The Stage class](The-Stage-class)
