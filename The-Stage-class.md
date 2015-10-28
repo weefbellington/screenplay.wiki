@@ -16,7 +16,7 @@ For an outgoing Stage, teardown is the reverse of setup:
 2. Each `Stage.Component` is notified of teardown
 3. The `Stage` removes its View, which is detached from the parent ViewGroup
 
-#####4.3 An example Stage
+An example Stage
 
 The following is an example Stage, which extends the `XmlStage` class. It provides a layout ID, which is used to inflate the View. It also provides a `Rigger`, which is used to animate the transition between Stages.
 
