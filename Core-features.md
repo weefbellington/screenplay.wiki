@@ -3,7 +3,7 @@ Screenplay is driven by a two primary architectural goals:
 1. **Reduce complexity**: monolithic UI components with [complex lifecycles](https://github.com/xxv/android-lifecycle) are bad and should be avoided. Applications should be built out of small, reusable parts
 2. **Reduce friction**: objects should be easy to create, and it should be easy to pass data between them.
 
-Screenplay is designed for View-based applications. The idea is to make it possible to run all of the application code in a single Activity, without the need for Fragments or Dialogs. The major features of screenplay include:
+The library is designed for View-based applications. The idea is to make it possible to run all of the application code in a single Activity, without the need for Fragments or Dialogs. The major features of screenplay include:
 
 **A unifying UI abstraction:**
 The building block of a screenplay application is the Stage. Each Stage is associated with single View. Simple screens consist of a single Stage. In more complex scenarios, modal stages can be used to create effects like dialogs, drawers, panels, etc.
