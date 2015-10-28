@@ -1,8 +1,8 @@
-Screenplay is driven by a few core principles:
+Screenplay is driven by a few philosophical principles:
 
-1. Low complexity: monolithic UI components with [complex lifecycles](https://github.com/xxv/android-lifecycle) are bad and should be avoided.
-2. Low friction: objects should be easy to create, and it should be easy to pass data between them.
-3. High modularity: applications should be built out of small, reusable parts.
+1. **Low complexity**: monolithic UI components with [complex lifecycles](https://github.com/xxv/android-lifecycle) are bad and should be avoided.
+2. **Low friction**: objects should be easy to create, and it should be easy to pass data between them.
+3. **High modularity**: applications should be built out of small, reusable parts.
 
 The idea is to make it possible to run all of the application code in a single Activity, without relying on Fragments. The major features of screenplay include:
 
