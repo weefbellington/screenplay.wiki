@@ -7,7 +7,7 @@ The Stage has only a few responsibilities: creating a View (`Stage#setUp`), dest
 A Stage's lifecycle is easy to understand. For an incoming Stage, setup happens in three discrete phases:
 
 1. The `Stage` creates its View, which is attached to a parent ViewGroup
-2. Each `Stage.Component` is notified of initialization
+2. Each [Stage.Component](The-Stage.Component-class) is notified of initialization
 3. A `Stage.Rigger` plays animations between the incoming and outgoing Stage.
 
 For an outgoing Stage, teardown is the reverse of setup:
