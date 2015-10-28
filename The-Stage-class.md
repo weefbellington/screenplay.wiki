@@ -68,4 +68,4 @@ public class DialogStage extends XmlStage {
 }
 ```
 
-{- **NEXT:**[The Stage.Rigger class](The-Stage.Rigger-class) -}
+{- **NEXT:** [The Stage.Rigger class](The-Stage.Rigger-class) -}
