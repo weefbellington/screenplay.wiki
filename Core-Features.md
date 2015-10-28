@@ -26,4 +26,4 @@ You don't need to put any business logic in `View` subclasses in a Screenplay ap
 **Plugin support:**
 Screenplay includes optional support for [Flow](https://github.com/square/flow) which is provided as a separate module. Flow provides an interface for managing the backstack, including pushing and popping new Stages from the stack, managing the history, etc.
 
-{- **Next:** [The Stage class](The-Stage-class) -}
+{- **NEXT:** [The Stage class](The-Stage-class) -}
