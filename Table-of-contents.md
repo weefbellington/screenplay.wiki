@@ -1,7 +1,5 @@
 Welcome to the screenplay wiki! This is a work in progress.
 
-###Table of contents
-
 1. [Core Features](Core-features)
 2. [The Stage class](The-Stage-class)
 3. [The Stage.Rigger class](The-Stage.Rigger-class)
