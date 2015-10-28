@@ -1,6 +1,6 @@
-*For information about versioning/dependencies, please see [the README](https://github.com/weefbellington/screenplay).*
+*For general information including the latest maven version, refer to [the README](https://github.com/weefbellington/screenplay).*
 
-*For information about changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/screenplay/CHANGELOG.md).*
+*For information about API changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/screenplay/CHANGELOG.md).*
 
 #### Table of Contents
 
