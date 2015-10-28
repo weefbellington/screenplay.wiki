@@ -8,12 +8,12 @@ A Stage's lifecycle is easy to understand. For an incoming Stage, setup happens 
 
 1. The `Stage` creates its View, which is attached to a parent ViewGroup
 2. Each [Stage.Component](The-Stage.Component-class) is notified of initialization
-3. A `Stage.Rigger` plays animations between the incoming and outgoing Stage.
+3. A [Stage.Rigger](The-Stage.Rigger-class) plays animations between the incoming and outgoing Stage.
 
 For an outgoing Stage, teardown is the reverse of setup:
 
-1. A `Stage.Rigger` plays an animation between the incoming and outgoing Stage
-2. Each `Stage.Component` is notified of teardown
+1. A [Stage.Rigger](The-Stage.Rigger-class) plays an animation between the incoming and outgoing Stage
+2. Each [Stage.Component](The-Stage.Component-class) is notified of teardown
 3. The `Stage` removes its View, which is detached from the parent ViewGroup
 
 #####An example Stage
