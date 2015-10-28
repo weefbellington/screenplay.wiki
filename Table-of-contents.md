@@ -1,3 +1,6 @@
+For information about versioning/dependencies, please see [the README](https://github.com/weefbellington/screenplay).
+For information about changes since the latest version, check out the [CHANGELOG](https://github.com/weefbellington/CHANGELOG.md)
+
 #####1. [Core Features](Core-features)
 #####2. [The Stage class](The-Stage-class)
 #####3. [The Stage.Rigger class](The-Stage.Rigger-class)
