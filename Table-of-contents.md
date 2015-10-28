@@ -2,6 +2,8 @@ For information about versioning/dependencies, please see [the README](https://g
 
 For information about changes since the previous version, check out the [CHANGELOG](https://github.com/weefbellington/CHANGELOG.md).
 
+### SECTIONS OF THIS WIKI
+
 #####1. [Core Features](Core-features)
 #####2. [The Stage class](The-Stage-class)
 #####3. [The Stage.Rigger class](The-Stage.Rigger-class)
