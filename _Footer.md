@@ -1,1 +1,1 @@
-**NEXT:** [The Stage.Component class](The-Stage.Component-class)
+**NEXT:** [The Stage class](The-Stage-class)
