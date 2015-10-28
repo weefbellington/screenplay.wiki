@@ -70,4 +70,4 @@ The following provide a few examples Flow navigation with Screenplay.
 
 It's entirely possible to manage the backstack without using Flow, or to write your own navigation plugin. A call to `Screenplay#dispatch` will trigger a screenplay navigation event; see the [ScreenplayDispatcher](https://github.com/weefbellington/screenplay/blob/flow-plugin-library/flow-plugin/src/main/java/com/davidstemmer/flow/plugin/screenplay/ScreenplayDispatcher.java) class in the flow-plugin library for an example.
 
-{-**NEXT:** [Odds and ends](Odds-and-ends)-}
+{-**NEXT:** [Odds and Ends](Odds-and-ends) -}
