@@ -1,4 +1,4 @@
-[Next] [The Stage class](The-Stage-class)
+(- Next: [The Stage class](The-Stage-class) -)
 
 Screenplay is driven by a two primary architectural goals:
 
