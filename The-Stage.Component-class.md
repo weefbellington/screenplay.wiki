@@ -24,3 +24,5 @@ public class DrawerLockingComponent implements Stage.Component {
     }
 }
 ```
+
+**NEXT:** [The Flow plugin](The-Flow-plugin)
