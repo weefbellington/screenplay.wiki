@@ -1,1 +1,0 @@
-**NEXT:** [The Stage class](The-Stage-class)
