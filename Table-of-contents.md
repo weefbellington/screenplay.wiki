@@ -6,4 +6,4 @@ Welcome to the screenplay wiki! This is a work in progress.
 4. [The Stage.Component class](The-Stage.Component-class)
 5. [The Flow Plugin](The-Flow-plugin)
 6. Implementing Your Own Plugins
-7. [odds and ends](Odds-and-ends)
+7. [Odds and Ends](Odds-and-ends)
