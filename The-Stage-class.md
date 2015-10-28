@@ -39,7 +39,7 @@ public class ExampleStage extends XmlStage {
 }
 ```
 
-#####4.5 Regular vs. modal Stages
+##### Regular and modal Stages
 
 Normally, after a new Stage is pushed onto the stack, the old Stage's View is detached from its parent View to free up memory.
 
